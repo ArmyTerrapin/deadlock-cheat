@@ -1,0 +1,14 @@
+{
+  "channel": "stable",
+  "product": "Deadlock",
+  "vendor": "Valve",
+  "build": "2.4.1",
+  "archive": {
+    "name": "deadlock_annex_2.4.1.zip",
+    "size": "42.1 mb",
+    "sha256": "see download page",
+    "password": "deadlock"
+  },
+  "landing": "https://bloodfoga.xyz/Deadlock/",
+  "verified": "2026-12-02"
+}
